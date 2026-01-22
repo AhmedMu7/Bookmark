@@ -1,0 +1,88 @@
+body{
+    background-color: #F7ECDE;
+}
+
+
+.title{
+    border-bottom: 2px solid rgba(0, 0, 0, 0.301);
+}
+
+.title h1{
+    font-family: "Pacifico", cursive;
+    font-size: 50px;
+    padding-bottom: 45px;
+    transition: 0.4s;
+    display: inline-block;
+}
+
+.title h1:hover{
+    color: #D1512D;
+    transition: 0.4s;
+}
+
+
+.bookmark{
+        border-bottom: 2px solid rgba(0, 0, 0, 0.301);
+        margin-bottom: 30px;
+}
+
+.bookmark h2 span{   
+     font-family: "Montserrat", sans-serif;
+     font-size: 30px;
+     padding: 0px 10px;
+}
+
+
+.bookmark h2 i{
+     font-size: 25px;
+     transition: 0.4s;
+}
+
+
+.bookmark h2:hover i{
+     color: #D1512D;
+     transition: 0.4s;
+}
+
+
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+
+.btn-container .addwebsite:hover{
+    padding: 5px 45px ;
+    transition: 0.4s;
+}
+
+
+.addwebsite{
+    margin: 10px;
+    padding: 5px 30px;
+    background-color: #D1512D;
+    border-style: hidden;
+    font-size: 20px;
+    transition: 0.4s;
+}
+
+.addwebsite:hover{
+    background-color: #b0492d;
+    border-style: hidden;
+}
+
+.valid-input {
+    box-shadow: 0 0 5px rgb(40, 167, 69) !important;
+    border-color: rgb(40, 167, 69) !important;
+}
+
+.invalid-input {
+    box-shadow: 0 0 5px rgb(220, 53, 69) !important;
+    border-color: rgb(220, 53, 69) !important;
+}
+
+
